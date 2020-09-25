@@ -1,5 +1,3 @@
-# Code
-
 ## Algorithm
 
 1. Storing the frequency of characters in the array. This task will require to traverse the string once. 
